@@ -1,0 +1,142 @@
+.landing-block {
+  --landing-ink: #211b20;
+  --landing-cream: #fffbec;
+  --landing-yellow: #ffe668;
+  --landing-pink: #ffd0dd;
+  --landing-lilac: #f5e6ff;
+  position: relative;
+  box-sizing: border-box;
+  width: calc(100% - 56px);
+  max-width: 1240px;
+  margin: clamp(38px, 5vw, 72px) auto;
+  color: var(--landing-ink);
+  font: 16px/1.5 Arimo, Arial, sans-serif;
+  scroll-margin-top: 20px;
+}
+.landing-anchor { position: absolute; top: 0; scroll-margin-top: 20px; }
+.landing-block h2 {
+  font: 400 clamp(36px, 5.25vw, 72px)/.98 AubreyPro, Georgia, serif;
+  letter-spacing: -.035em; margin: 0;
+}
+.landing-block h3 { font: 700 clamp(22px, 2.4vw, 32px)/1.15 Arimo, Arial, sans-serif; margin: 0; }
+.landing-heading { margin-bottom: clamp(18px, 2.6vw, 32px); }
+.landing-block p { margin: 0; }
+.landing-block em { font-style: normal; }
+.landing-block .hero-button { background: var(--landing-ink); color: #fff; min-height: 46px; }
+.landing-block .hero-button:hover { background: #492438; }
+.landing-block a:focus-visible, .landing-block button:focus-visible,
+.landing-block summary:focus-visible, .landing-block input:focus-visible {
+  outline: 2px solid var(--landing-ink); outline-offset: 3px;
+}
+.school-block { padding: clamp(22px, 4.5vw, 56px); background: var(--landing-cream); border-radius: 28px; }
+.school-intro { display: grid; align-items: center; grid-template-columns: 1fr .86fr; gap: clamp(24px, 5vw, 76px); }
+.school-intro .section-kicker { font-weight: 700; margin-bottom: 12px; }
+.school-intro h2 + p, .signup-copy p { margin-top: 20px; font-size: clamp(17px, 1.85vw, 22px); max-width: 36ch; }
+.school-intro em { background: linear-gradient(transparent 70%, #ff87a6 70% 91%, transparent 91%); }
+.school-photo { background: #ffc5d5; border-radius: 26px; padding: 12px 12px 20px; }
+.school-photo img { display: block; width: 100%; border-radius: 17px; height: auto; aspect-ratio: 1.58; object-fit: cover; }
+.school-benefits { margin: 26px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.school-benefits li { padding: 15px 17px; border-radius: 15px; background: white; }
+.school-benefits b { display: block; font-size: 1.12rem; }
+.school-benefits span { display: block; margin-top: 3px; }
+.course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.course-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+  padding: clamp(21px, 3.5vw, 44px); border-radius: 22px;
+  background: #fff3bd; scroll-margin-top: 20px;
+}
+.course-card:nth-child(2) { background: var(--landing-pink); }
+.course-card:nth-child(3) { background: var(--landing-lilac); }
+.course-card:nth-child(4) { background: var(--landing-yellow); }
+.course-card > p { max-width: 45ch; }
+.course-rate { margin-top: auto; padding-top: 10px; }
+.course-rate strong { font-size: clamp(24px, 3vw, 36px); letter-spacing: -.025em; }
+.course-count { font-weight: 700; }
+.teacher-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.teacher-card {
+  border-radius: 22px; overflow: hidden; background: var(--landing-cream);
+  border: 1px solid #efe1b8;
+}
+.teacher-photo { display: grid; place-items: end center; height: clamp(168px,20vw,220px); background: var(--landing-pink); }
+.teacher-card:nth-child(2) .teacher-photo { background: var(--landing-yellow); }
+.teacher-card:nth-child(3) .teacher-photo { background: var(--landing-lilac); }
+.teacher-photo img { width: clamp(128px, 15vw, 176px); height: auto; align-self: center; }
+.teacher-copy { padding: clamp(16px, 2.35vw, 26px); }
+.teacher-role { font-weight: 700; padding: 5px 0 10px; }
+.review-grid { display: grid; grid-template-columns: 1.25fr .8fr; gap: 16px; }
+.review-panel, .review-video {
+  min-width: 0; background: var(--landing-cream); border-radius: 22px;
+  margin: 0; padding: clamp(13px, 2.5vw, 28px);
+}
+.review-image {
+  display: grid; place-items: center; background: white;
+  min-height: 230px; border-radius: 15px; overflow: hidden;
+}
+.review-image a { width: 100%; display: block; }
+.review-image img { display: block; width: 100%; height: clamp(230px, 34vw, 440px); object-fit: contain; }
+.review-controls { display: flex; justify-content: center; align-items: center; gap: 18px; padding-top: 12px; font-weight: 700; }
+.review-controls button { color: var(--landing-ink); border: 1px solid var(--landing-ink); border-radius: 50%; width: 44px; height: 44px; font-size: 1.2rem; }
+.review-controls button:hover { background: var(--landing-yellow); }
+.review-video { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; background: var(--landing-pink); }
+.review-video img { width: 100%; height: auto; border-radius: 14px; }
+.review-video h3 { margin-bottom: 14px; }
+.signup-block {
+  display: grid; grid-template-columns: .9fr 1.1fr; align-items: center;
+  gap: clamp(20px,4vw,54px); background: var(--landing-yellow);
+  padding: clamp(22px,4.5vw,56px); border-radius: 28px;
+}
+.signup-copy em { display: inline-block; background: linear-gradient(transparent 76%, #ff85a4 76% 95%, transparent 95%); }
+.signup-form { min-width: 0; padding: clamp(16px, 3vw, 30px); background: #fff; border-radius: 18px; }
+.signup-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.signup-fields label { display: grid; gap: 4px; font-weight: 700; }
+.signup-email { grid-column: 1/-1; }
+.signup-fields input {
+  box-sizing: border-box; width: 100%; min-height: 44px; padding: 9px 11px;
+  color: inherit; background: #fffdf4; border: 1px solid #958891; border-radius: 8px;
+  font: 400 16px/1.25 Arimo, Arial, sans-serif;
+}
+.signup-form fieldset { border: 0; padding: 0; margin: 14px 0 12px; }
+.signup-form legend { font-weight: 700; padding: 0; }
+.signup-form fieldset label { display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px 5px 0; min-height: 28px; }
+.signup-form input[type="radio"], .signup-form input[type="checkbox"] { accent-color: #ac2851; width: 17px; height: 17px; flex: none; margin: 0; }
+.signup-consent { display: flex; align-items: flex-start; gap: 8px; font-size: .875rem; line-height: 1.4; margin-bottom: 14px; }
+.signup-consent a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.signup-form .hero-button { width: 100%; }
+.signup-form .signup-status { margin-top: 8px; color: #55454d; font-size: .875rem; }
+.faq-list { display: grid; gap: 10px; }
+.faq-list details { border: 1px solid #e8d4de; background: #fff1f5; border-radius: 16px; }
+.faq-list summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+  gap: 14px; padding: 14px clamp(14px,2.6vw,28px); min-height: 32px;
+  font-weight: 700; font-size: clamp(16px,2vw,20px);
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; flex: none; border-radius: 50%; text-align: center; width: 30px; line-height: 30px; background: var(--landing-yellow); }
+.faq-list details[open] summary::after { content: '−'; }
+.faq-list details p { margin: 0 clamp(14px,2.6vw,28px) 18px; max-width: 76ch; }
+.surf-end { max-width: 1240px; width: calc(100% - 56px); }
+@media (max-width: 760px) {
+  .landing-block, .surf-end { width: calc(100% - 24px); }
+  .school-intro, .course-grid, .teacher-grid, .review-grid, .signup-block { grid-template-columns: 1fr; gap: 12px; }
+  .school-benefits { grid-template-columns: 1fr; margin-top: 14px; gap: 8px; }
+  .school-benefits li { padding: 11px 12px; }
+  .school-photo { padding: 8px 8px 12px; }
+  .school-photo img { aspect-ratio: 1.8; }
+  .course-card { padding: 18px; }
+  .course-card .hero-button { width: 100%; }
+  .teacher-card { display: grid; grid-template-columns: minmax(83px, .38fr) 1fr; }
+  .teacher-photo { height: 100%; min-height: 124px; place-items: center; }
+  .teacher-photo img { width: 85%; }
+  .teacher-copy { padding: 13px; }
+  .review-video { display: grid; grid-template-columns: minmax(74px,.7fr) 1fr; align-items: center; gap: 10px; }
+  .review-video .hero-button { padding: 8px; font-size: .9rem; }
+  .signup-block { padding: 16px; }
+  .signup-copy { padding: 4px; }
+  .signup-copy p { margin-top: 10px; }
+  .signup-fields { grid-template-columns: 1fr; }
+}
+.teacher-photo img {
+  aspect-ratio: 1; object-fit: cover; object-position: center;
+  border-radius: 50%; border: 3px solid #fffdf4;
+}
+.review-video img { aspect-ratio: 4/3; object-fit: cover; }

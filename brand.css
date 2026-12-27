@@ -1,0 +1,112 @@
+:root {
+  --brand-ink: #211b20;
+  --brand-yellow: #ffe668;
+  --brand-pink: #ff648b;
+  --brand-cream: #fffbec;
+}
+.brand-logo {
+  color: var(--brand-ink);
+  display: inline-flex;
+  align-items: center;
+  gap: .34em;
+  font: 24px/1 Arimo, Arial, sans-serif;
+  white-space: nowrap;
+}
+.brand-word { display: grid; gap: .11em; }
+.brand-word b { font: 400 1.22em/.85 AubreyPro, Georgia, serif; letter-spacing: -.045em; }
+.brand-word small { font: 700 .49em/1.18 Arimo, Arial, sans-serif; letter-spacing: .17em; text-transform: uppercase; }
+.brand-mark { display: block; flex: none; position: relative; }
+.surf-mark {
+  width: 1.22em; height: 1.74em; transform: rotate(27deg);
+  border-radius: 75% 75% 76% 76% / 66% 66% 90% 90%;
+  border: .075em solid var(--brand-ink);
+  background: linear-gradient(90deg, var(--brand-pink) 36%, var(--brand-yellow) 37% 49%, var(--brand-pink) 50% 58%, var(--brand-yellow) 59% 70%, var(--brand-pink) 71%);
+}
+.surf-mark::after {
+  content: ''; position: absolute; width: .86em; height: .32em; left: -.34em; bottom: .03em;
+  transform: rotate(-27deg); border-top: .075em solid var(--brand-ink);
+  border-bottom: .075em solid var(--brand-ink); border-radius: 55%;
+}
+.brand-wave { padding: .1em .18em; }
+.brand-wave .brand-word b { position: relative; padding-bottom: .14em; }
+.brand-wave .brand-word b::after {
+  content: ''; position: absolute; inset: auto 1% 0 2%; height: .16em;
+  border-top: .11em solid var(--brand-pink); border-radius: 66% 44% 25% 70%; transform: rotate(-4deg);
+}
+.brand-wave .brand-word small { text-align: center; }
+.club-mark {
+  display: grid; place-items: center; width: 1.55em; height: 1.55em; margin-right: .04em;
+  border-radius: 50%; background: var(--brand-pink); border: .075em solid var(--brand-ink);
+  box-shadow: .12em .1em 0 var(--brand-ink);
+  color: var(--brand-ink); font: 400 1.18em/1 AubreyPro, Georgia, serif;
+  letter-spacing: -.09em; transform: rotate(-9deg);
+}
+.brand-club .brand-word b { font: 800 .82em/1 Arimo, Arial, sans-serif; letter-spacing: -.065em; }
+.brand-club .brand-word small { font-size: .47em; }
+.cee-header {
+  max-width: 1240px; margin: 12px auto 0; width: calc(100% - 56px);
+  background: var(--brand-cream); border: 1px solid #f0e5bd; border-radius: 20px;
+}
+.cee-header-inner { box-sizing: border-box; min-height: 68px; padding: 8px 18px; gap: clamp(12px, 2vw, 26px); }
+.cee-brand-link { display: inline-flex; align-items: center; flex: none; width: fit-content; padding: 4px 7px; color: var(--brand-ink); }
+.cee-desktop-nav { gap: clamp(16px, 2vw, 34px); font-weight: 700; }
+.cee-header-phone { margin-left: auto; font-weight: 700; }
+.cee-header .cee-header-cta { border-radius: 10px; background: var(--brand-ink); color: white; }
+.cee-header .cee-header-cta:hover { background: #492438; }
+.cee-footer {
+  box-sizing: border-box; max-width: 1240px; margin: 28px auto 24px;
+  width: calc(100% - 56px); border-radius: 28px; overflow: hidden;
+  color: var(--brand-ink); background: #ffd0dd; font: 16px/1.35 Arimo, Arial, sans-serif;
+}
+.cee-footer-main {
+  display: grid; align-items: center; grid-template-columns: 1fr 1fr auto;
+  gap: 28px; padding: 32px clamp(22px, 4vw, 56px);
+}
+.cee-footer-brand { display: grid; gap: 7px; }
+.cee-footer-brand p { margin: 0; }
+.cee-footer-brand .brand-logo { font-size: 29px; }
+.cee-footer-nav { display: grid; grid-template-columns: repeat(2, minmax(max-content, 1fr)); gap: 10px 16px; }
+.cee-footer a { color: inherit; }
+.cee-footer-phone { font-weight: 700; font-size: 1.14rem; display: inline-block; white-space: nowrap; margin-bottom: 8px; }
+.cee-socials { display: flex; gap: 8px; flex-wrap: wrap; }
+.cee-socials a { padding: 6px 12px; border: 1px solid var(--brand-ink); border-radius: 100px; }
+.cee-socials a:hover { background: var(--brand-ink); color: white; }
+.cee-footer-bottom {
+  display: flex; justify-content: space-between; gap: 16px;
+  align-items: center; background: var(--brand-yellow); padding: 13px clamp(22px,4vw,56px);
+  font-size: .9rem;
+}
+.cee-footer-bottom a:last-child { white-space: nowrap; }
+.cee-desktop-nav a:hover, .cee-footer-nav a:hover, .cee-footer-bottom a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cee-header a:focus-visible, .cee-footer a:focus-visible, .logo-gallery a:focus-visible { outline: 2px solid var(--brand-ink); outline-offset: 4px; }
+.logo-gallery { margin: 0; background: var(--brand-cream); color: var(--brand-ink); font: 16px/1.45 Arimo, Arial, sans-serif; }
+.logo-gallery-main { max-width: 1160px; padding: 35px 24px 60px; margin: auto; }
+.logo-gallery a { color: inherit; }
+.logo-gallery-back { display: inline-block; font-weight: 700; }
+.logo-gallery h1 { font: 400 clamp(38px, 6.2vw, 74px)/1.02 AubreyPro, Georgia, serif; margin: 28px 0; }
+.logo-gallery h1 em { font-style: normal; }
+.logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.logo-card { display: flex; flex-direction: column; background: white; border-radius: 22px; overflow: hidden; border: 1px solid #eadfc9; }
+.logo-sample { background: var(--brand-yellow); min-height: 190px; display: grid; place-items: center; padding: 18px; }
+.logo-card-wave .logo-sample { background: #ffd0dd; }
+.logo-card-club .logo-sample { background: #f5e6ff; }
+.logo-sample .brand-logo { font-size: clamp(24px, 3.4vw, 44px); }
+.logo-card-copy { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.logo-card h2, .logo-card p { margin: 0; }
+.logo-card a { margin-top: auto; padding-top: 10px; font-weight: 700; }
+@media (max-width: 920px) {
+  .cee-header .cee-mobile-menu nav { background: var(--brand-cream); }
+}
+@media (max-width: 760px) {
+  .cee-header, .cee-footer { width: calc(100% - 24px); }
+  .cee-header { margin-top: 8px; border-radius: 16px; }
+  .cee-header-inner { min-height: 56px; padding: 4px 10px; }
+  .cee-header .brand-logo { font-size: 21px; }
+  .cee-footer { margin-top: 18px; border-radius: 20px; }
+  .cee-footer-main { grid-template-columns: 1fr; gap: 17px; padding: 20px; }
+  .cee-footer-nav { gap: 9px 12px; }
+  .cee-footer-bottom { padding: 12px 20px; }
+  .logo-grid { grid-template-columns: 1fr; }
+  .logo-sample .brand-logo { font-size: 42px; }
+  .logo-sample { min-height: 150px; }
+}
