@@ -1,0 +1,51 @@
+.hero-course-intro h1{font-size:clamp(42px,5.6vw,78px);line-height:.98}
+.hero-course-intro .hero-description{margin:22px 0 18px}
+.hero-copy .hint{max-width:42ch;line-height:1.35;font-size:15px;margin:14px 0 0}
+.shortcut{display:none}
+.landing-block a:not(.hero-button):not(.review-image a),.shortcut{color:inherit;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.duo,.student,.story{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{padding:clamp(24px,3.8vw,50px);border-radius:26px}
+.cream{background:#fffbec}.pink{background:#ffd0dd}.lilac{background:#f5e6ff}
+.duo article{display:flex;flex-direction:column;align-items:flex-start}
+.panel h2{font-size:clamp(36px,4.1vw,58px);margin:15px 0;text-wrap:balance}
+.panel p,.landing-heading p,.signup-form>p{font-size:clamp(17px,1.35vw,19px);margin:12px 0 18px;max-width:58ch}
+.duo .hero-button{margin-top:auto}
+.student,.story{align-items:center;gap:6%}
+.dialog{display:grid;gap:16px}
+.dialog span{background:white;max-width:75%;width:fit-content;padding:15px 22px;border-radius:22px 22px 22px 4px;font-weight:bold;font-size:clamp(17px,1.6vw,23px);line-height:1.25}
+.dialog span:nth-child(2){justify-self:end;background:#ffe668;border-radius:22px 22px 4px}
+.adult{text-align:center;margin-block:-12px}
+.course-card small{display:inline-block;margin:0 0 4px 10px;font-size:14px;vertical-align:middle;background:#fff;border-radius:22px;padding:6px 10px;transform:rotate(-3deg)}
+.row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:26px 0}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.cases a{background:#ffd0dd;border-radius:18px;padding:20px;display:grid;gap:8px;text-decoration:none!important}
+.cases a:nth-child(2){background:#ffe668}.cases a:nth-child(3){background:#f5e6ff}
+.cases strong{font:400 clamp(34px,3.3vw,50px)/1 AubreyPro,serif}
+.cases span{font-size:15px;text-decoration:underline;text-underline-offset:4px}
+#exam-results{padding-top:18px}
+.story{margin-bottom:44px;grid-template-columns:4fr 6fr}
+.story div:first-child p{font-size:21px}
+.signup-fields select{width:100%;min-width:0;background:#fffdf4;border:1px solid #958891;padding:9px 6px;border-radius:8px;font:400 16px Arimo,sans-serif;min-height:44px;color:inherit}
+.signup-fields label{min-width:0}
+.signup-fields [hidden]{display:none}
+#draft{padding:14px;font-size:16px;background:#fffbec;border-radius:12px;overflow-wrap:anywhere}
+.surf-end p{font:17px/1.4 Arimo,sans-serif;margin-bottom:16px}
+[id]{scroll-margin-top:22px}
+@media(max-width:1140px){.cee-header-phone{display:none}.cee-header-inner{justify-content:space-between}}
+@media(max-width:920px){.cee-header .cee-header-cta{display:inline-flex;font-size:14px;padding:6px 10px;min-height:38px;margin-left:auto}.cee-header-inner{gap:8px}.cee-header .cee-mobile-menu{margin-left:0}}
+@media(max-width:760px){
+.hero-course-intro h1{font-size:clamp(32px,10.1vw,60px)}
+.hero-course-intro .hero-description{margin:16px 0 12px}
+.hero-copy .hint{font-size:14px;margin-top:10px}
+.shortcut{display:inline-block;font-size:14px;margin:12px 0 0}
+.duo,.student,.story,.cases{grid-template-columns:1fr;gap:14px}
+.panel{padding:22px}.panel h2{font-size:clamp(33px,8vw,46px)}
+.dialog{gap:9px}.dialog span{padding:12px 16px}
+.row .hero-button{width:100%}.row{justify-content:center}
+.course-card small{margin-left:5px;font-size:12px}
+.story{margin-bottom:28px}.story p{margin-bottom:8px}
+.signup-block .signup-copy p{font-size:17px}
+}
+@media(max-width:400px){.cee-header .brand-logo{font-size:17px}.cee-header .cee-header-cta{font-size:12px;padding:4px 6px}.cee-header-inner{gap:4px}}
+html{scroll-behavior:auto}
+@media(max-width:760px){.surf-name{font-size:13px;padding:8px 11px}.surf-name b{font-size:17px}.cee-mobile-menu summary{padding-inline:10px}.hero-course-intro .hero-button{font-size:14px}}
