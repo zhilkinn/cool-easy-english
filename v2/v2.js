@@ -28,11 +28,11 @@ function render(){
     el.parentElement.hidden = !exam;
     if(!exam) el.value='';
   }
-  $('title').innerHTML = child ? 'Бесплатная диагностика для ребёнка' : defaults[0];
-  $('intro').textContent = child ? 'Обсудим, что даётся ребёнку сложнее всего, проверим его уровень и составим план. Вы сможете выбрать занятия в школе или использовать план самостоятельно.' : defaults[1];
-  $('extra').hidden = child && !exam;
-  $('extra').textContent = exam ? 'Сравним текущий уровень с нужным баллом и оценим, что реально успеть к дате экзамена.' : defaults[2];
-  const text=['Здравствуйте! Хочу записать'+(child?' ребёнка':'ся')+' на бесплатную диагностику.'];
+  $('title').innerHTML = child ? 'Бесплатный пробный урок для ребёнка' : defaults[0];
+  $('intro').textContent = child ? 'Познакомимся с ребёнком и обсудим, что даётся ему сложнее всего.' : defaults[1];
+  
+  $('extra').textContent = exam ? 'Сравним текущий уровень с нужным баллом и оценим, что реально успеть к дате экзамена. План останется у вас.' : child ? 'План останется у вас. Можно продолжить самостоятельно или с преподавателем школы.' : defaults[2];
+  const text=['Здравствуйте! Хочу записать'+(child?' ребёнка':'ся')+' на бесплатный пробный урок.'];
   if(person.selectedIndex<2) text.push((child?'Ребёнок учится':'Я учусь')+(person.selectedIndex?' в вузе.':' в школе.'));
   if(goal.selectedIndex) text.push('Цель — '+goal.value+'.');
   if(kind.selectedIndex) text.push('Формат — '+kind.value+'.');
@@ -56,19 +56,23 @@ document.querySelectorAll('a[href="#request"],[data-path]').forEach(link=>link.a
     kind.selectedIndex=['','group','mixed','individual'].indexOf(k);
     goal.selectedIndex=1;
   }
-  if(['IELTS','TOEFL','other','exam-price'].includes(k)){
+  const exams = {IELTS:'IELTS', TOEFL:'TOEFL', 'ОГЭ':'ОГЭ', 'ЕГЭ':'ЕГЭ', other:'Другой экзамен', 'exam-price':'Подготовка к IELTS или TOEFL'};
+  if(Object.hasOwn(exams,k)){
     kind.selectedIndex=0;
-    const i=['IELTS','TOEFL','other'].indexOf(k);
-    if(i>=0){if(goal.selectedIndex!==i+2)when.value=score.value='';goal.selectedIndex=i+2;}
-    else if(goal.selectedIndex<2) goal.selectedIndex=4;
+    if(k==='ОГЭ'||k==='ЕГЭ') person.selectedIndex=0;
+    if(!(k==='exam-price' && ['IELTS','TOEFL'].includes(goal.value))){
+      if(goal.value!==exams[k]) when.value=score.value='';
+      goal.value=exams[k];
+    }
   }
   render();
-  if(link.hash==='#request')track('diagnosis_click',k||link.closest('section')?.id||'navigation');
+  if(link.hash==='#request')track('trial_click',k||link.closest('section')?.id||'navigation');
 }));
 document.querySelector('.signup-fields').addEventListener('input',e=>{
   if(e.target===who && who.selectedIndex===1)person.selectedIndex=0;
   if(e.target===kind && kind.selectedIndex && goal.selectedIndex>=2)goal.selectedIndex=1;
   if(e.target===goal){
+    if(['ОГЭ','ЕГЭ'].includes(goal.value))person.selectedIndex=0;
     when.value=score.value='';
     if(goal.selectedIndex>=2)kind.selectedIndex=0;
   }

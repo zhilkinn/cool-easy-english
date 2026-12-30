@@ -49,3 +49,46 @@
 @media(max-width:400px){.cee-header .brand-logo{font-size:17px}.cee-header .cee-header-cta{font-size:12px;padding:4px 6px}.cee-header-inner{gap:4px}}
 html{scroll-behavior:auto}
 @media(max-width:760px){.surf-name{font-size:13px;padding:8px 11px}.surf-name b{font-size:17px}.cee-mobile-menu summary{padding-inline:10px}.hero-course-intro .hero-button{font-size:14px}}
+
+/* Разговорный английский и пробный урок */
+.hero-course-intro h1{font-size:clamp(28px,4vw,56px);line-height:1.01;letter-spacing:-.03em}
+.hero-course-intro h1 em{display:inline-block}
+.hero-course-intro .hero-intro{font-size:clamp(14px,1.2vw,17px);line-height:1.24}
+.hero-intro svg{flex-shrink:0}
+.hero-course-intro .hero-description{max-width:46ch;font-size:clamp(16px,1.38vw,20px);line-height:1.36;margin-top:20px}
+.hero-copy .hint{max-width:52ch}
+.shortcut{display:inline-block;margin-top:12px;font-size:15px}
+.why{margin-top:32px!important;max-width:40ch}
+.school-intro h2{font-size:clamp(36px,4.25vw,58px)}
+.exam-link{margin-top:14px}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+.voices figure{background:#fff3bd;border-radius:20px;margin:0;padding:clamp(18px,2vw,28px);display:flex;flex-direction:column;gap:18px}
+.voices figure:nth-child(2){background:#f5e6ff}
+.voices figure:nth-child(3){background:#ffedf2}
+.voices blockquote{margin:0;font-size:clamp(17px,1.45vw,20px);line-height:1.4}
+.voices figcaption{margin-top:auto;font-weight:700}
+.cases a{grid-template-rows:auto auto 1fr auto;align-content:start}
+.cases a p{margin:0 0 6px;font-size:16px;font-weight:400}
+.exams-school{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:22px}
+.exams-school .row{justify-content:center}
+.exams-school .hero-button{width:min(100%,260px)}
+.signup-copy h2{font-size:clamp(36px,4.4vw,60px)}
+.signup-copy .duration{font-weight:700}
+.steps{padding:0;margin:22px 0;list-style:none;counter-reset:step;display:grid;gap:15px;font-size:17px}
+.steps li{display:grid;grid-template-columns:32px 1fr;gap:10px;counter-increment:step}
+.steps li:before{content:counter(step);font-weight:700;background:white;border-radius:50%;text-align:center;line-height:32px;height:32px}
+.signup-copy #extra{font-size:17px}
+.signup-fields select{text-overflow:ellipsis}
+@media(max-width:760px){
+.hero-course-intro h1{font-size:clamp(22px,7.25vw,50px)}
+.hero-course-intro .hero-intro{font-size:14px}
+.hero-course-intro .hero-description{margin-top:16px}
+.voices,.exams-school{grid-template-columns:1fr;gap:12px}
+.exams-school .row{margin:0}
+.exams-school .hero-button{width:100%}
+.cases a{grid-template-rows:auto}
+}
+@media(min-width:761px) and (max-width:960px){.hero-course-intro .hero-button{padding-inline:9px;font-size:14px}.hero-course-intro h1{font-size:3.92vw}.surf-name{font-size:14px}}
+@media(max-width:760px){.hero-course-art .surf-name{max-width:44%;font-size:clamp(11px,3.1vw,14px);width:auto}.hero-course-intro h1{line-height:1.07}}
+.hero-course-intro h1{font-size:clamp(28px,3.95vw,53px)}
+@media(max-width:760px){.hero-course-intro h1{font-size:clamp(22px,7.15vw,50px)}}
