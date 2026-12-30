@@ -71,7 +71,22 @@
 </figure>
 <div class="review-video" style="display:flex;align-items:center;justify-content:center;min-width:0">
 <h3 style="margin:0">Видеоотзыв</h3>
-<iframe title="Видеоотзыв об обучении в Cool Easy English" src="https://vkvideo.ru/video_ext.php?oid=157118034&amp;id=456239154" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="display:block;border:0;border-radius:14px;width:min(100%,270px);aspect-ratio:9/16;height:auto;background:#211b20"></iframe>
+<div style="position:relative;width:min(100%,270px)">
+<video controls playsinline preload="none" poster="review.jpg" aria-label="Видеоотзыв об обучении в Cool Easy English" style="display:block;border-radius:14px;width:min(100%,270px);aspect-ratio:9/16;height:auto;background:#211b20">
+<source src="review.mp4" type="video/mp4">
+<a href="review.mp4">Открыть видеоотзыв</a>
+</video>
+<button type="button" aria-label="Воспроизвести видеоотзыв" style="position:absolute;inset:0;margin:auto;width:64px;height:64px;background:#211b20d9;color:white;border:2px solid white;border-radius:50%;font-size:25px;cursor:pointer;padding:0 0 0 4px">▶</button>
+</div>
+<script>
+{
+ const video=document.querySelector('.review-video video');
+ const play=video.nextElementSibling;
+ play.addEventListener('click',()=>{play.hidden=true;video.play().catch(()=>{play.hidden=false})});
+ video.addEventListener('play',()=>{play.hidden=true});
+ video.addEventListener('ended',()=>{play.hidden=false});
+}
+</script>
 </div>
 </div>
 </section>
